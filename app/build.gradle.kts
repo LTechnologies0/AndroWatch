@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "ltechnologies.onionphone.androwatch"
-    compileSdk = 37
+    compileSdk = 38
 
     defaultConfig {
         applicationId = "ltechnologies.onionphone.androwatch"
         minSdk = 26
         targetSdk = 37
-        versionCode = 4
-        versionName = "0.1.3"
+        versionCode = 5
+        versionName = "0.1.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

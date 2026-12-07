@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "ltechnologies.onionphone.androwatch.collector.tier.passive"
-    compileSdk = 37
+    compileSdk = 38
     defaultConfig { minSdk = 26 }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

@@ -41,13 +41,13 @@ jobs:
     steps:
       - uses: actions/first-interaction@v3
         with:
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
-          issue-message: |
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_message: |
             Thanks for opening an issue on **AndroWatch**!
 
             - Check [docs/ARCHITECTURE.md](https://github.com/LTechnologies0/AndroWatch/blob/main/docs/ARCHITECTURE.md) for module layout
             - For security issues, use **private vulnerability reporting** (see SECURITY.md)
-          pr-message: |
+          pr_message: |
             Thanks for your pull request!
 
             CI will run unit tests, assemble a debug APK, and run CodeQL.
